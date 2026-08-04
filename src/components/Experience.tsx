@@ -39,10 +39,10 @@ export function Experience() {
               >
                 {/* Content Card */}
                 <div className="w-full md:w-[45%] group">
-                  <div className="p-8 bg-white rounded-xl shadow-xl transition-all duration-300 relative">
+                  <div className="p-8 bg-slate-800 border border-slate-700 rounded-xl shadow-xl transition-all duration-300 relative">
                     {/* Tooltip triangle */}
                     <div
-                      className={`hidden md:block absolute top-10 w-4 h-4 bg-white rotate-45 ${
+                      className={`hidden md:block absolute top-10 w-4 h-4 bg-slate-800 border-l border-b border-slate-700 rotate-45 ${
                         index % 2 === 0
                           ? "-left-2"
                           : "-right-2"
@@ -53,7 +53,7 @@ export function Experience() {
                       <h4 className="text-xl font-bold text-teal-600">
                         {exp.title}
                       </h4>
-                      <div className="flex items-center gap-2 text-slate-500 font-semibold">
+                      <div className="flex items-center gap-2 text-slate-300 font-semibold">
                         <Briefcase className="w-4 h-4" />
                         {exp.company} {exp.location && `| ${exp.location}`}
                       </div>
@@ -62,7 +62,7 @@ export function Experience() {
                     <div className="space-y-4">
                       <ul className="space-y-2">
                         {exp.description.map((desc, i) => (
-                          <li key={i} className="text-slate-600 text-sm leading-relaxed flex gap-2">
+                          <li key={i} className="text-slate-200 text-sm leading-relaxed flex gap-2">
                             <span className="text-teal-500 font-bold">•</span>
                             {desc}
                           </li>
@@ -74,7 +74,7 @@ export function Experience() {
                         {exp.technologies.map((tech) => (
                           <span
                             key={tech}
-                            className="px-2 py-0.5 bg-slate-100 border border-slate-200 rounded text-slate-600 text-[10px] font-medium uppercase tracking-wider"
+                            className="px-2 py-0.5 bg-slate-900 border border-slate-700 rounded text-slate-200 text-[10px] font-medium uppercase tracking-wider"
                           >
                             {tech}
                           </span>

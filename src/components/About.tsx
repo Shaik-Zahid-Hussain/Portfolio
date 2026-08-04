@@ -1,6 +1,6 @@
 import { motion } from "framer-motion";
 import { personalInfo } from "../data/portfolio";
-import { Code2, Server, Zap, Users } from "lucide-react";
+import { Code2, Server, Database, PlugZap } from "lucide-react";
 
 export function About() {
   const highlights = [
@@ -11,22 +11,22 @@ export function About() {
         "Designing APIs, services, and data models that stay maintainable at scale.",
     },
     {
-      icon: <Zap className="w-8 h-8" />,
-      title: "Production Delivery",
-      description:
-        "Shipping features end-to-end with clean code and pragmatic decisions.",
-    },
-    {
       icon: <Server className="w-8 h-8" />,
-      title: "Reliable Execution",
+      title: "REST API Development",
       description:
-        "Testing, error handling, and performance focus for stable releases.",
+        "Building clear, reliable APIs with FastAPI, Flask, and practical error handling.",
     },
     {
-      icon: <Users className="w-8 h-8" />,
-      title: "Team Collaboration",
+      title: "Database Design",
       description:
-        "Working effectively with cross-functional teams in Agile environments.",
+        "Modeling data with maintainable schemas and efficient PostgreSQL and MySQL queries.",
+      icon: <Database className="w-8 h-8" />,
+    },
+    {
+      icon: <PlugZap className="w-8 h-8" />,
+      title: "API Integration",
+      description:
+        "Connecting services and external APIs into dependable backend workflows.",
     },
   ];
 
@@ -64,7 +64,7 @@ export function About() {
             className="flex justify-center lg:justify-start"
           >
             <div className="relative group">
-              <div className="relative z-10 w-full max-w-[600px] rounded-2xl overflow-hidden border-4 border-white shadow-2xl">
+              <div className="relative z-10 w-full max-w-[360px] rounded-2xl overflow-hidden border-4 border-white shadow-2xl">
                 <img
                   src="/WhatsApp Image 2026-03-10 at 4.08.45 PM.jpeg"
                   alt={personalInfo.name}
@@ -85,14 +85,14 @@ export function About() {
             transition={{ duration: 0.6 }}
           >
             <h3 className="text-2xl font-bold text-white mb-6">
-              Full Stack Software Developer
+              Python Backend & Software Developer
             </h3>
             <p className="text-slate-400 leading-relaxed mb-8">
-              With hands-on experience in both backend development and frontend
-              technologies, I specialize in building scalable solutions that
-              solve real-world problems. From data pipelines processing
-              thousands of API calls to machine learning models predicting
-              outcomes, I bring a pragmatic approach to every project.
+              I am a Python backend and software developer focused on building
+              reliable REST APIs, backend systems, and data-driven applications.
+              With 7+ months of internship experience and 6+ completed projects,
+              I bring a practical approach to API integration, database design,
+              testing, and clean, maintainable code.
             </p>
 
             {/* Quick Stats */}

@@ -86,44 +86,6 @@ export function Skills() {
           ))}
         </div>
 
-        {/* Additional Technologies */}
-        <motion.div
-          initial={{ opacity: 0, y: 30 }}
-          whileInView={{ opacity: 1, y: 0 }}
-          viewport={{ once: true }}
-          transition={{ duration: 0.6, delay: 0.4 }}
-          className="mt-12 p-8 bg-white rounded-2xl border border-slate-200 shadow-xl"
-        >
-          <h3 className="text-lg font-bold text-slate-800 mb-6 text-center">
-            Also Familiar With
-          </h3>
-          <div className="flex flex-wrap justify-center gap-3">
-            {[
-              "Jupyter Notebook",
-              "VS Code",
-              "PyCharm",
-              "IntelliJ IDEA",
-              "MS Excel",
-              "Apache Spark",
-              "Databricks",
-              "MongoDB",
-            ].map((tech, index) => (
-              <motion.span
-                key={tech}
-                initial={{ opacity: 0, scale: 0.8 }}
-                whileInView={{ opacity: 1, scale: 1 }}
-                viewport={{ once: true }}
-                transition={{
-                  duration: 0.3,
-                  delay: 0.5 + index * 0.03,
-                }}
-                className="px-4 py-2 bg-slate-50 border border-slate-200 rounded-full text-slate-700 font-medium text-sm hover:border-indigo-500 hover:text-indigo-600 transition-all duration-300"
-              >
-                {tech}
-              </motion.span>
-            ))}
-          </div>
-        </motion.div>
       </div>
     </section>
   );

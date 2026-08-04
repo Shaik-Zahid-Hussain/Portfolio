@@ -50,10 +50,10 @@ export interface Certification {
 
 export const personalInfo = {
   name: "Shaik Zahid Hussain",
-  title: "Software Developer",
+  title: "Python Backend Developer",
   email: "zahidhussain6@gmail.com",
   location: "India",
-  availability: "Open to internships and full stack roles",
+  availability: "Open to Python backend and software development roles",
   linkedin: "https://www.linkedin.com/in/shaikzahidhussain",
   github: "https://github.com/Zahid-Hussain-Shaik",
   instagram: "https://www.instagram.com/zahid_shaik_56?igsh=N2hhOHQ0dHE2YnFi",
@@ -64,50 +64,41 @@ export const skillCategories: SkillCategory[] = [
     title: "Programming Languages",
     skills: [
       { name: "Python", level: 95 },
-      { name: "TypeScript", level: 85 },
+      { name: "SQL", level: 88 },
       { name: "JavaScript", level: 90 },
-      { name: "Java", level: 60 },
-      { name: "HTML/CSS", level: 88 },
     ],
   },
   {
-    title: "Frameworks & Libraries",
+    title: "Backend",
     skills: [
-      { name: "React", level: 88 },
-      { name: "Flask", level: 90 },
       { name: "FastAPI", level: 85 },
-      { name: "Django", level: 82 },
-      { name: "Redux", level: 78 },
-      { name: "Tailwind CSS", level: 85 },
+      { name: "Flask", level: 90 },
+      { name: "REST API", level: 88 },
     ],
   },
   {
-    title: "Machine Learning & AI",
-    skills: [
-      { name: "scikit-learn", level: 85 },
-      { name: "SpaCy", level: 80 },
-      { name: "TensorFlow/PyTorch", level: 70 },
-      { name: "OpenCV", level: 78 },
-      { name: "Pandas/NumPy", level: 88 },
-    ],
-  },
-  {
-    title: "Database & Storage",
+    title: "Database",
     skills: [
       { name: "PostgreSQL", level: 85 },
       { name: "MySQL", level: 80 },
-      { name: "SQL Server", level: 75 },
-      { name: "MongoDB", level: 70 },
     ],
   },
   {
-    title: "Tools & Platforms",
+    title: "Tools",
     skills: [
       { name: "Git", level: 90 },
-      { name: "AWS", level: 75 },
+      { name: "GitHub", level: 90 },
       { name: "Docker", level: 78 },
-      { name: "Apache Spark", level: 72 },
-      { name: "Databricks", level: 70 },
+      { name: "Postman", level: 85 },
+      { name: "Locust", level: 75 },
+    ],
+  },
+  {
+    title: "Frontend",
+    skills: [
+      { name: "HTML", level: 88 },
+      { name: "CSS", level: 85 },
+      { name: "JavaScript", level: 90 },
     ],
   },
 ];
@@ -121,25 +112,25 @@ export const experiences: Experience[] = [
     startDate: "2023",
     endDate: "2025",
     description: [
-      "Built a Python data pipeline to fetch, parse, and clean real-time weather data from the OpenWeatherMap REST API",
-      "Processing 1,000+ API calls per run with automated workflows, cutting effort by about 80%",
-      "Designed a fault-tolerant JSON-to-dataset transformation layer with modular error handling",
-      "Integrated output into a live weather application serving 100+ daily users with under 2s response latency",
+      "Built a weather application using Python and Flask by integrating the OpenWeatherMap REST API",
+      "Processed and displayed real-time weather data with proper error handling",
+      "Designed reusable backend modules for API requests and JSON data processing",
+      "Used Git and GitHub for version control throughout development",
     ],
-    technologies: ["Python", "Flask", "REST API", "PostgreSQL", "AWS", "Docker"],
+    technologies: ["Python", "Flask", "REST API", "Git", "GitHub", "JSON"],
   },
   {
-    title: "Software Developer Intern",
+    title: "Frontend Developer Intern",
     company: "Renu Sharma Foundation",
     location: "Remote",
     type: "Internship",
     startDate: "2023",
     endDate: "2023",
     description: [
-      "Developed and shipped 10+ responsive UI modules in HTML5, CSS3, and JavaScript following Agile sprint cycles",
-      "Achieved cross-device compatibility with zero post-release regressions",
-      "Refactored component library to eliminate redundant styling code, reducing CSS duplication by about 30%",
-      "Improved delivery speed across multiple sprint cycles while collaborating with the design team",
+      "Developed responsive UI modules using HTML5, CSS3, and JavaScript following Agile sprint cycles",
+      "Improved cross-device compatibility through responsive layouts and consistent browser testing",
+      "Refactored reusable styling patterns to keep frontend code consistent and maintainable",
+      "Collaborated with the design team to deliver frontend updates across sprint cycles",
     ],
     technologies: ["HTML5", "CSS3", "JavaScript", "React", "Git"],
   },
@@ -147,9 +138,30 @@ export const experiences: Experience[] = [
 
 export const projects: Project[] = [
   {
+    title: "Token Bucket Rate Limiter",
+    description:
+      "Built a production-minded rate-limiting service that protects REST APIs and keeps request traffic within defined limits.",
+    problem:
+      "API services need predictable traffic control to prevent bursts from overwhelming backend resources.",
+    solution:
+      "Implemented the token bucket algorithm with FastAPI, persistent storage options for PostgreSQL and SQLite, Locust load testing, and Dockerized development workflows.",
+    technologies: [
+      "Python",
+      "FastAPI",
+      "PostgreSQL",
+      "SQLite",
+      "REST APIs",
+      "Locust",
+      "Docker",
+    ],
+    image: "/images/token-bucket-rate-limiter.png",
+    github:
+      "https://github.com/Zahid-Hussain-Shaik/Token-Bucket-Rate-Limiter-Service",
+  },
+  {
     title: "Weather Application",
     description:
-      "Deployed a resilient service with live weather updates, reducing data latency and enabling accurate forecasts for 100+ daily users.",
+      "Deployed a resilient service with live weather updates, reliable API handling, and accurate location-based forecasts.",
     problem: "Existing weather dashboards were slow, inconsistent and lacked production-grade API reliability.",
     solution:
       "Built a Flask API with OpenWeather integration, caching, error handling and a responsive frontend that delivers stable location-based forecasts.",
@@ -220,7 +232,7 @@ export const education: Education[] = [
     institution: "Jawaharlal Nehru Technological University Anantapur",
     location: "Andhra Pradesh, India",
     startDate: "2021",
-    endDate: "2026",
+    endDate: "2025",
     description: "Computer Science and Engineering",
   },
   {
@@ -247,7 +259,7 @@ export const certifications: Certification[] = [
     image: "/Certificates/Cloud computing-1.png",
   },
   {
-    title: "Python Full Stack Certification",
+    title: "Python Development Certification",
     issuer: "Sri Vency Technologies",
     image: "/Certificates/Full Stack Python Devlopment Completion Certficate.jpg",
   },

@@ -1,6 +1,6 @@
 import { motion, AnimatePresence } from "framer-motion";
 import { personalInfo } from "../data/portfolio";
-import { Github, Linkedin, Mail, Menu, X } from "lucide-react";
+import { Menu, X } from "lucide-react";
 import { useState, useEffect } from "react";
 
 export function Navbar() {
@@ -30,10 +30,10 @@ export function Navbar() {
       initial={{ y: -100 }}
       animate={{ y: 0 }}
       transition={{ duration: 0.6 }}
-      className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 ${
+      className={`fixed top-0 left-0 right-0 z-50 mx-4 mt-3 rounded-2xl border backdrop-blur-lg transition-all duration-300 ${
         isScrolled
-          ? "bg-slate-950/90 backdrop-blur-lg border-b border-slate-800"
-          : "bg-transparent"
+          ? "bg-slate-950/95 border-slate-700 shadow-xl shadow-slate-950/30 overflow-hidden"
+          : "bg-slate-950/75 border-slate-800/80 shadow-lg shadow-slate-950/20"
       }`}
     >
       <div className="container mx-auto px-6">
@@ -47,7 +47,7 @@ export function Navbar() {
                 className="w-full h-full object-cover"
               />
             </div>
-            <span className="text-white font-semibold hidden sm:block">
+              <span className="text-white font-semibold hidden sm:block">
               {personalInfo.name.split(" ")[0]}{" "}
               <span className="text-indigo-400">
                 {personalInfo.name.split(" ")[1]}
@@ -67,32 +67,6 @@ export function Navbar() {
                 <span className="absolute -bottom-1 left-0 w-0 h-0.5 bg-indigo-500 group-hover:w-full transition-all duration-300" />
               </a>
             ))}
-          </div>
-
-          {/* Social Links */}
-          <div className="hidden lg:flex items-center gap-4">
-            <a
-              href={personalInfo.github}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="p-2 text-slate-400 hover:text-white transition-colors"
-            >
-              <Github className="w-5 h-5" />
-            </a>
-            <a
-              href={personalInfo.linkedin}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="p-2 text-slate-400 hover:text-white transition-colors"
-            >
-              <Linkedin className="w-5 h-5" />
-            </a>
-            <a
-              href={`mailto:${personalInfo.email}`}
-              className="p-2 text-slate-400 hover:text-white transition-colors"
-            >
-              <Mail className="w-5 h-5" />
-            </a>
           </div>
 
           {/* Mobile Menu Button */}
@@ -130,30 +104,6 @@ export function Navbar() {
                   {link.label}
                 </a>
               ))}
-              <div className="flex gap-4 pt-4 border-t border-slate-800">
-                <a
-                  href={personalInfo.github}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="p-3 bg-slate-800/50 rounded-lg text-slate-400 hover:text-white transition-colors"
-                >
-                  <Github className="w-5 h-5" />
-                </a>
-                <a
-                  href={personalInfo.linkedin}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="p-3 bg-slate-800/50 rounded-lg text-slate-400 hover:text-white transition-colors"
-                >
-                  <Linkedin className="w-5 h-5" />
-                </a>
-                <a
-                  href={`mailto:${personalInfo.email}`}
-                  className="p-3 bg-slate-800/50 rounded-lg text-slate-400 hover:text-white transition-colors"
-                >
-                  <Mail className="w-5 h-5" />
-                </a>
-              </div>
             </div>
           </motion.div>
         )}

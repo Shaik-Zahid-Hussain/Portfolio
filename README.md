@@ -1,60 +1,82 @@
-# Professional Developer Portfolio - Shaik Zahid Hussain
+# Shaik Zahid Hussain — Developer Portfolio
 
-This is a modern, responsive, and high-fidelity developer portfolio built with React, TypeScript, Tailwind CSS, and Framer Motion. It showcases engineering depth, technical skills, and a results-oriented approach to software development.
+Personal portfolio for **Shaik Zahid Hussain**, a Python Backend Developer and Software Developer focused on REST APIs, backend systems, database design, and API integration.
 
-## 🚀 Key Features
+Built with React, TypeScript, Tailwind CSS, and Framer Motion. The site includes a charcoal slate, teal, and gold visual theme with responsive layouts and animated sections.
 
-- **Modern UI/UX**: Premium dark theme with sleek gradients and smooth micro-animations.
-- **Vertical Roadmaps**: High-fidelity timeline layouts for Education and Work Experience.
-- **Visual Projects Gallery**: Responsive grid with project thumbnails, detailed case studies, and direct links to GitHub and Live demos.
-- **Visual Certifications**: A dedicated grid for showcasing industry certifications and internships.
-- **Mobile Responsive**: Fully optimized for all screen sizes from mobile devices to desktop monitors.
+## Highlights
 
-## 📸 Portfolio Preview
+- Python backend developer profile with 7+ months of internship experience
+- 6+ featured projects with case-study details and GitHub links
+- Token Bucket Rate Limiter project with a custom technical thumbnail
+- Work experience and education timelines
+- Certifications and internship gallery with certificate previews
+- Responsive design for mobile, tablet, and desktop
+- Resume download and contact form powered by `mailto:`
 
-### Hero Section
-![Hero Section](public/screenshots/hero.png)
+## Featured Projects
 
-### About Me
-![About Section](public/screenshots/about.png)
+1. **Token Bucket Rate Limiter** — Python, FastAPI, PostgreSQL, SQLite, REST APIs, Locust, Docker
+2. **Weather Application** — Python, Flask, OpenWeather REST API
+3. **AI-Powered Resume Analyzer** — Python, Flask, REST API, SQL
+4. **Spam Mail Detection System**
+5. **Student Performance Prediction**
+6. **Real-time Object Detection**
+7. **E-commerce Platform**
 
+## Portfolio Skills
 
-### Featured Projects
-![Projects Grid](public/screenshots/projects_grid.png)
-![View More on GitHub Button](public/screenshots/projects_more.png)
+- **Programming Languages:** Python, SQL, JavaScript
+- **Backend:** FastAPI, Flask, REST API
+- **Database:** PostgreSQL, MySQL
+- **Tools:** Git, GitHub, Docker, Postman, Locust
+- **Frontend:** HTML, CSS, JavaScript
 
+## Portfolio Tech Stack
 
+- React 18 and TypeScript
+- Vite
+- Tailwind CSS
+- Framer Motion
+- Lucide React
 
-## 🛠️ Tech Stack
-
-- **Frontend**: React.js, TypeScript
-- **Styling**: Tailwind CSS, Lucide React (Icons)
-- **Animations**: Framer Motion
-- **Hosting**: Render / Vercel
-
-## 🏗️ Getting Started
+## Run Locally
 
 ### Prerequisites
-- Node.js (v18+)
-- npm or pnpm
+
+- Node.js 18+
+- pnpm
 
 ### Installation
-1. Clone the repository:
-   ```bash
-   git clone https://github.com/Zahid-Hussain-Shaik/portfolio.git
-   ```
-2. Install dependencies:
-   ```bash
-   npm install
-   ```
-3. Start the development server:
-   ```bash
-   npm run dev
-   ```
 
-## 📝 License
+```bash
+git clone https://github.com/Zahid-Hussain-Shaik/Portfolio.git
+cd Portfolio
+pnpm install
+pnpm dev
+```
 
-Distributed under the MIT License. See `LICENSE` for more information.
+The development server runs at `http://localhost:5173`.
 
----
-© 2026 Shaik Zahid Hussain.
+### Production Build
+
+```bash
+pnpm build
+```
+
+## Repository Structure
+
+```text
+src/
+  components/       Portfolio sections and UI components
+  data/             Portfolio content and project data
+public/
+  images/           Project thumbnails and visual assets
+  Certificates/     Certificate previews
+```
+
+## License
+
+Distributed under the MIT License.
+
+© 2026 Shaik Zahid Hussain
